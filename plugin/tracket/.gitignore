@@ -1,0 +1,7 @@
+.merlin
+*.conf
+*.d
+*.o
+*.cmt
+*.cmi
+*.cmx

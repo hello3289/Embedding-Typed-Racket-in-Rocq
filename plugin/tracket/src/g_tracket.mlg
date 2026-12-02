@@ -1,0 +1,14 @@
+DECLARE PLUGIN "tracket.plugin"
+
+{
+  open Stdarg
+}
+
+
+VERNAC COMMAND EXTEND TRacket CLASSIFIED AS SIDEFF
+| [ "TRacket" ident(name) open_binders(inputs) ":" 
+    constr(result_type) ":=" constr(body) ] -> 
+  { Remake.run name inputs result_type body }
+END 
+
+

@@ -1,0 +1,12 @@
+META.tracket-plugin
+-R theories TRacket_plugin
+
+-I .
+
+-I src
+# in tuto0 with -generate-meta-for-package, the META was generated next to the mlpack
+# so -I src did both jobs
+
+src/g_tracket.mlg
+src/remake.ml
+src/tracket_plugin.mlpack

@@ -1,0 +1,16 @@
+# ripped straight from the rocq tutorial
+package "trracket" (
+    directory = "src"
+
+    version = "dev"
+    description = "a plugin for writing embedded Typed Racket definitions in Rocq easier"
+    
+    requires = "rocq-runtime.vernac rocq-runtime.interp"
+
+    archive(byte) = "trracket_plugin.cma"
+    archive(native) = "trracket_plugin.cmxa"
+    plugin(byte) = "trracket_plugin.cma"
+    plugin(native) = "trracket_plugin.cmxs"
+)
+
+directory = "."
